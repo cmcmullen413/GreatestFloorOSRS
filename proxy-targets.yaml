@@ -1,0 +1,6 @@
+config:
+  - name: Greatest Floor OSRS
+    jav_config_url: https://client.blurite.io/jav_local_233.ws
+    revision: 233
+    modulus: c2dd72429a38f88107ab68b3b1f53f538d26227c685e38f57628a2ec24f824e5d4adc9f7c51a992e59b46db73a147a45efe479c38db020a06a55206599772e290d0820e9a0989ccfc586b9a0bfa2166933fbf96e1980f2c9e8d9082696606b10f202ec6161464eb00c5960a4c8f9eeec1cf1739ca2fe6edb3e995acfbf17823f
+    export_binaries: false
